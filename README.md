@@ -5,6 +5,8 @@ Equipo de laboratorio para ver, paso a paso, cómo una señal analógica se conv
 ![Equipo ATOM](docs/images/equipo_frontal.jpeg)
 *Equipo ATOM terminado.*
 
+### Video demostrativo: https://youtu.be/obGqeQkYhrg
+
 ### Integrantes:
 Ángel Arzuaga, María Camila Castilla, Cristian Sepúlveda y Esteban Toro
 
