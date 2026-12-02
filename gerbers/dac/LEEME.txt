@@ -1,0 +1,25 @@
+Placa DAC - Gerbers para fresadora (una sola capa)
+Tamano: 112 x 100 mm   (unidades: mm, coordenadas absolutas)
+
+ARCHIVOS PARA LA MAQUINA
+  dac-B_Cu.gbl          Cobre a fresar (B.Cu, cara inferior). Incluye el plano de tierra.
+  dac-Edge_Cuts.gm1     Contorno de corte de la placa (rectangulo).
+  dac.drl               Taladros Excellon (mm), PTH y NPTH en un solo archivo:
+                       0.8 mm = pines y vias de puentes, 3.0 mm = 4 huecos de tornillos.
+
+IMPORTANTE - CARA INFERIOR
+  Los Gerber de KiCad estan vistos desde ARRIBA (sin espejo), como dicta el estandar.
+  Como se fresa B.Cu, en el software CAM (FlatCAM, CopperCAM, CircuitCAM...)
+  marca la capa como "Bottom" o aplica espejo en X a B.Cu, Edge.Cuts y .drl a la vez
+  (los tres con el mismo eje), para que coincidan al voltear la placa.
+  Referencia visual: dac-B_Cu_vista_desde_cobre.pdf muestra como debe verse el cobre
+  una vez fresado, mirando la placa por la cara de cobre.
+
+NO FRESAR
+  F.Cu no se incluye como Gerber a proposito: son los puentes de cable (5 aprox.,
+  10 huecos de via). Estan en dac-guia_puentes_F.Cu.pdf (vista superior, lado de componentes):
+  cada puente es un cable aislado entre dos vias, por encima de la placa.
+
+OTROS
+  dac-drl_map.pdf       Mapa de taladros por diametro.
+  dac-job.gbrjob        Archivo de trabajo de KiCad (informativo).

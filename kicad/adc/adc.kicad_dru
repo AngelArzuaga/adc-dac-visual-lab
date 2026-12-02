@@ -1,0 +1,4 @@
+(version 1)
+(rule "C11_tramo_corto"
+	(constraint track_width (min 0.8mm))
+	(condition "A.Type == 'Track' && A.intersectsCourtyard('C11')"))
