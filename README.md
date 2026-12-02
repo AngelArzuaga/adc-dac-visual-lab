@@ -94,7 +94,7 @@ adc-dac-visual-lab/
 ├── 3d/
 │   ├── carcasa/              # Carcasa y tapa (STL para imprimir)
 │   └── placas/               # Modelos 3D de las placas con componentes (STEP)
-├── datasheets/               # Hojas de datos de los componentes
+├── datasheets/               # Hojas de datos de los componentes y manual de usuario
 ├── docs/
 │   ├── images/               # Fotos del equipo e imágenes usadas en este README
 │   ├── esquematicos/         # Esquemáticos en PDF
